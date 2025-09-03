@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Catalogo
+comment1.params=
+comment1.target=Catalogo()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Catalogo\r\n
+comment2.params=pelicula
+comment2.target=void\ agregarPelicula(Pelicula)
+comment3.params=
+comment3.target=java.lang.String\ getPeliculas()
+comment4.params=titulo
+comment4.target=java.lang.String\ buscarPeliculaPorTitulo(java.lang.String)
+comment5.params=
+comment5.target=java.lang.String\ toString()
+numComments=6
